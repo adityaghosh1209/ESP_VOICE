@@ -174,7 +174,8 @@ The `model` partition stores ESP-SR speech recognition models.
 
 Install ESP-IDF from:
 
-https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/
+[visit site for version 5.5.4](https://docs.espressif.com/projects/esp-idf/en/v5.5.4/esp32/get-started/index.html#)
+Please donot install other versions of espidf, multiple files get misplaced
 
 ---
 
