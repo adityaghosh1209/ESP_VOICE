@@ -32,8 +32,8 @@
 #include "model_path.h"
 
 // --- Wi-Fi Settings ---
-#define WIFI_SSID "aditya" // Edit this
-#define WIFI_PASS "Ad@Sa@Av!23" // Edit this
+#define WIFI_SSID "aditya" 
+#define WIFI_PASS "Ad@Sa@Av!23" 
 
 static const char *CAM_TAG = "main";
 static const char *TAG = "voice_control";
